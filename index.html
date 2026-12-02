@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Intercel · Celulares, planes y recargas</title>
+  <meta name="description" content="Celulares, tablets y accesorios con crédito fácil. Planes Telcel, recargas y las mejores ofertas en Intercel.">
+  <meta name="theme-color" content="#f5f5f7">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barra superior -->
+  <div class="promo-bar">
+    <p>Hasta 24 meses de crédito en celulares con solo tu INE. <a href="#credito">Conoce cómo</a></p>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#inicio" class="nav__logo" aria-label="Intercel inicio">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="3" width="14" height="26" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="16" cy="24.5" r="1.4" fill="currentColor"/></svg>
+        <span>intercel</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Principal">
+        <a href="#celulares" data-filter="celulares">Celulares</a>
+        <a href="#celulares" data-filter="tablets">Tablets</a>
+        <a href="#celulares" data-filter="accesorios">Accesorios</a>
+        <a href="#credito">Crédito</a>
+        <a href="#planes">Planes</a>
+        <a href="#recargas">Recargas</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Sucursal</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Buscar">
+          <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        </button>
+        <button class="icon-btn bag" id="bagBtn" aria-label="Mi lista">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="bag__count" id="bagCount" hidden>0</span>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="search" id="search">
+      <div class="search__inner">
+        <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
+        <input type="search" id="searchInput" placeholder="Busca un equipo, marca o accesorio" autocomplete="off">
+      </div>
+      <ul class="search__results" id="searchResults"></ul>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- HERO principal -->
+    <section class="hero hero--dark">
+      <div class="hero__text reveal">
+        <p class="eyebrow">Recién llegado</p>
+        <h1>iPhone 17 Pro</h1>
+        <p class="hero__sub">Llévatelo hoy desde <strong data-desde="iphone-17-pro">—</strong> al mes.</p>
+        <div class="cta-row">
+          <a class="btn" href="#" data-open="iphone-17-pro">Comprar</a>
+          <a class="link" href="#credito">Calcular mi crédito <span>›</span></a>
+        </div>
+      </div>
+      <div class="hero__art reveal" data-art="iphone-17-pro" data-color="0"></div>
+    </section>
+
+    <!-- HERO secundario -->
+    <section class="hero hero--light">
+      <div class="hero__text reveal">
+        <p class="eyebrow eyebrow--blue">Planes Telcel</p>
+        <h2>Datos para todo.<br>Precio para ti.</h2>
+        <p class="hero__sub">Planes desde $199 al mes con redes sociales ilimitadas.</p>
+        <div class="cta-row">
+          <a class="btn" href="#planes">Ver planes</a>
+          <a class="link" href="#recargas">Hacer una recarga <span>›</span></a>
+        </div>
+      </div>
+      <div class="hero__art hero__art--duo reveal">
+        <div data-art="galaxy-s25-ultra" data-color="1"></div>
+        <div data-art="galaxy-s25" data-color="0"></div>
+      </div>
+    </section>
+
+    <!-- Mosaico de tarjetas -->
+    <section class="tiles">
+      <article class="tile tile--light reveal">
+        <p class="eyebrow">Tablets</p>
+        <h3>iPad Air</h3>
+        <p>Ligero. Potente. Listo para crear.</p>
+        <div class="cta-row"><a class="btn btn--sm" href="#" data-open="ipad-air">Comprar</a><a class="link" href="#celulares" data-filter="tablets">Ver tablets <span>›</span></a></div>
+        <div class="tile__art" data-art="ipad-air" data-color="0"></div>
+      </article>
+      <article class="tile tile--dark reveal">
+        <p class="eyebrow">Crédito Intercel</p>
+        <h3>Estrena hoy.<br>Paga a tu ritmo.</h3>
+        <p>Pagos semanales, quincenales o mensuales.</p>
+        <div class="cta-row"><a class="btn btn--sm" href="#credito">Solicitar</a></div>
+        <div class="tile__stat"><span>24</span><small>meses para pagar</small></div>
+      </article>
+      <article class="tile tile--sand reveal">
+        <p class="eyebrow">Audio</p>
+        <h3>AirPods Pro 3</h3>
+        <p>Silencio cuando lo necesitas.</p>
+        <div class="cta-row"><a class="btn btn--sm" href="#" data-open="airpods-pro">Comprar</a><a class="link" href="#celulares" data-filter="accesorios">Accesorios <span>›</span></a></div>
+        <div class="tile__art" data-art="airpods-pro" data-color="0"></div>
+      </article>
+      <article class="tile tile--blue reveal">
+        <p class="eyebrow">Recargas Amigo</p>
+        <h3>Recarga en 1 minuto.</h3>
+        <p>Desde $20 con redes sociales incluidas.</p>
+        <div class="cta-row"><a class="btn btn--sm btn--white" href="#recargas">Recargar</a></div>
+        <div class="tile__chips"><span>$50</span><span>$100</span><span>$200</span></div>
+      </article>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="section" id="celulares">
+      <div class="section__head reveal">
+        <h2>Encuentra tu próximo equipo.</h2>
+        <p>Todos con garantía, listos para activar con Telcel y con opción a crédito.</p>
+      </div>
+      <div class="tabs reveal" role="tablist">
+        <button class="tab is-active" data-cat="todos">Todo</button>
+        <button class="tab" data-cat="celulares">Celulares</button>
+        <button class="tab" data-cat="tablets">Tablets</button>
+        <button class="tab" data-cat="accesorios">Accesorios</button>
+        <span class="tabs__sep"></span>
+        <select id="brandFilter" aria-label="Marca"><option value="">Todas las marcas</option></select>
+        <select id="sortBy" aria-label="Ordenar">
+          <option value="">Destacados</option>
+          <option value="asc">Menor precio</option>
+          <option value="desc">Mayor precio</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="grid__empty" id="gridEmpty" hidden>No encontramos equipos con esos filtros.</p>
+    </section>
+
+    <!-- CRÉDITO -->
+    <section class="section section--gray" id="credito">
+      <div class="section__head reveal">
+        <p class="eyebrow eyebrow--blue">Crédito Intercel</p>
+        <h2>Tu celular nuevo, en pagos que sí caben.</h2>
+        <p>Elige el equipo, el enganche y el plazo. Te decimos al momento cuánto pagas.</p>
+      </div>
+
+      <div class="credit reveal">
+        <div class="credit__calc">
+          <label class="field">
+            <span>Equipo</span>
+            <select id="cEquipo"></select>
+          </label>
+          <label class="field">
+            <span>Enganche <b id="cEngancheLbl"></b></span>
+            <input type="range" id="cEnganche" min="10" max="60" step="5" value="20">
+          </label>
+          <div class="field">
+            <span>Plazo</span>
+            <div class="seg" id="cPlazos"></div>
+          </div>
+          <div class="field">
+            <span>Frecuencia de pago</span>
+            <div class="seg" id="cFrecuencia">
+              <button data-f="semanal">Semanal</button>
+              <button data-f="quincenal">Quincenal</button>
+              <button data-f="mensual" class="is-active">Mensual</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="credit__result">
+          <div class="credit__art" id="cArt"></div>
+          <p class="credit__label" id="cFreqLbl">Pago mensual</p>
+          <p class="credit__amount" id="cPago">$0</p>
+          <dl class="credit__detail">
+            <div><dt>Precio de contado</dt><dd id="cPrecio"></dd></div>
+            <div><dt>Enganche</dt><dd id="cEng"></dd></div>
+            <div><dt>Número de pagos</dt><dd id="cNum"></dd></div>
+            <div><dt>Total a pagar</dt><dd id="cTotal"></dd></div>
+          </dl>
+          <a class="btn btn--block" id="cSolicitar" href="#" target="_blank" rel="noopener">Solicitar este crédito</a>
+          <p class="fine">Cálculo de referencia. Sujeto a aprobación y a la política de crédito vigente.</p>
+        </div>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal"><span>1</span><h4>Trae tu INE</h4><p>Y un comprobante de domicilio reciente. Nada más.</p></div>
+        <div class="step reveal"><span>2</span><h4>Respuesta en minutos</h4><p>Revisamos tu solicitud en tienda o por WhatsApp.</p></div>
+        <div class="step reveal"><span>3</span><h4>Sal estrenando</h4><p>Te entregamos el equipo activado y configurado.</p></div>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="section" id="planes">
+      <div class="section__head reveal">
+        <p class="eyebrow eyebrow--blue">Planes Telcel Libre</p>
+        <h2>Elige el plan. Nosotros hacemos el resto.</h2>
+        <p>Contrata con o sin equipo. Conserva tu número con portabilidad gratis.</p>
+      </div>
+      <div class="plans" id="plans"></div>
+      <p class="fine center">*Aplica política de uso justo. Precios con IVA incluido. Consulta términos y vigencia en tienda.</p>
+    </section>
+
+    <!-- RECARGAS -->
+    <section class="section section--dark" id="recargas">
+      <div class="section__head reveal">
+        <p class="eyebrow eyebrow--light">Recargas Amigo</p>
+        <h2>Recarga saldo sin salir de casa.</h2>
+        <p>Elige el monto, escribe tu número y listo.</p>
+      </div>
+      <div class="topup reveal">
+        <div class="topup__amounts" id="amounts"></div>
+        <form class="topup__form" id="topupForm" novalidate>
+          <div class="topup__summary" id="topupSummary"></div>
+          <label class="field field--dark">
+            <span>Número Telcel a 10 dígitos</span>
+            <input type="tel" id="tNumero" inputmode="numeric" maxlength="12" placeholder="55 1234 5678" required>
+          </label>
+          <label class="field field--dark">
+            <span>Confirma el número</span>
+            <input type="tel" id="tNumero2" inputmode="numeric" maxlength="12" placeholder="55 1234 5678" required>
+          </label>
+          <p class="form-msg" id="tMsg" role="alert"></p>
+          <button type="submit" class="btn btn--block">Continuar</button>
+          <p class="fine fine--light">Te confirmamos la recarga por WhatsApp con tu folio.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- OFERTAS -->
+    <section class="section" id="ofertas">
+      <div class="section__head reveal">
+        <h2>Ofertas del mes.</h2>
+        <p>Válidas hasta agotar existencias.</p>
+      </div>
+      <div class="offers" id="offers"></div>
+      <div class="deals">
+        <h3 class="reveal">Precios rebajados</h3>
+        <div class="rail" id="dealsRail"></div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="perks">
+      <div class="perk reveal"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><h4>Garantía real</h4><p>Equipos nuevos, sellados y con garantía de fábrica.</p></div>
+      <div class="perk reveal"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4z"/><path d="M4 10h16"/><path d="M7 14h3"/></svg><h4>Paga como quieras</h4><p>Efectivo, tarjeta, transferencia o crédito Intercel.</p></div>
+      <div class="perk reveal"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><h4>Entrega local</h4><p>Te lo llevamos a domicilio dentro de la ciudad.</p></div>
+      <div class="perk reveal"><svg viewBox="0 0 24 24"><path d="M12 21c4.97 0 9-3.58 9-8s-4.03-8-9-8-9 3.58-9 8c0 1.9.75 3.65 2 5l-1 3 3.5-1.2c1.3.77 2.9 1.2 4.5 1.2z"/></svg><h4>Te asesoramos</h4><p>Pasamos tus datos, contactos y fotos al equipo nuevo.</p></div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section section--gray" id="contacto">
+      <div class="contact">
+        <div class="contact__info reveal">
+          <p class="eyebrow eyebrow--blue">Visítanos</p>
+          <h2>Estamos para ayudarte.</h2>
+          <ul class="contact__list">
+            <li><b>Dirección</b><span data-negocio="direccion"></span><span data-negocio="ciudad"></span></li>
+            <li><b>Horario</b><span data-negocio="horario"></span></li>
+            <li><b>Teléfono</b><span data-negocio="telefono"></span></li>
+            <li><b>Correo</b><span data-negocio="correo"></span></li>
+          </ul>
+          <div class="cta-row">
+            <a class="btn" id="waContacto" href="#" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+            <a class="link" id="mapLink" href="#" target="_blank" rel="noopener">Cómo llegar <span>›</span></a>
+          </div>
+        </div>
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <h3>¿Buscas algo en especial?</h3>
+          <label class="field"><span>Nombre</span><input type="text" id="fNombre" required></label>
+          <label class="field"><span>Teléfono</span><input type="tel" id="fTel" inputmode="numeric" required></label>
+          <label class="field"><span>Me interesa</span>
+            <select id="fInteres">
+              <option>Comprar un celular</option>
+              <option>Crédito para celular</option>
+              <option>Contratar un plan</option>
+              <option>Portabilidad</option>
+              <option>Accesorios</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label class="field"><span>Mensaje</span><textarea id="fMsg" rows="3"></textarea></label>
+          <p class="form-msg" id="fMsgOut" role="alert"></p>
+          <button class="btn btn--block" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__note">Los precios mostrados incluyen IVA y pueden cambiar sin previo aviso. Imágenes ilustrativas. Las marcas y nombres de productos pertenecen a sus respectivos dueños. Planes y recargas sujetos a disponibilidad, términos y condiciones de Telcel.</p>
+      <div class="footer__cols">
+        <div><h5>Comprar</h5><a href="#celulares" data-filter="celulares">Celulares</a><a href="#celulares" data-filter="tablets">Tablets</a><a href="#celulares" data-filter="accesorios">Accesorios</a><a href="#ofertas">Ofertas</a></div>
+        <div><h5>Servicios</h5><a href="#credito">Crédito</a><a href="#planes">Planes</a><a href="#recargas">Recargas</a><a href="#contacto">Portabilidad</a></div>
+        <div><h5>Intercel</h5><a href="#contacto">Sucursal</a><a href="#contacto">Contacto</a><a href="#" id="waFooter" target="_blank" rel="noopener">WhatsApp</a></div>
+      </div>
+      <div class="footer__bottom">
+        <p>Copyright © <span id="year"></span> Intercel. Todos los derechos reservados.</p>
+        <p>México</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ficha de producto -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="mName">
+      <button class="modal__close" data-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="modal__art" id="mArt"></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="mTag"></p>
+        <h3 id="mName"></h3>
+        <p class="modal__lema" id="mLema"></p>
+        <p class="modal__price" id="mPrice"></p>
+        <p class="modal__monthly" id="mMonthly"></p>
+        <div class="swatches" id="mColors"></div>
+        <p class="swatch-name" id="mColorName"></p>
+        <ul class="specs" id="mSpecs"></ul>
+        <div class="modal__ctas">
+          <a class="btn btn--block" id="mBuy" href="#" target="_blank" rel="noopener">Apartar por WhatsApp</a>
+          <button class="btn btn--block btn--ghost" id="mCredit">Calcular crédito</button>
+          <button class="btn btn--block btn--ghost" id="mSave">Agregar a mi lista</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mi lista -->
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__backdrop" data-close-drawer></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>Mi lista</h3>
+        <button class="modal__close" data-close-drawer aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <ul class="drawer__list" id="bagList"></ul>
+      <div class="drawer__foot">
+        <div class="drawer__total"><span>Total de contado</span><b id="bagTotal">$0</b></div>
+        <a class="btn btn--block" id="bagSend" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </div>
+    </div>
+  </aside>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.7-1.8-3.7-1.8-5.7C5 9.9 9.9 5.1 16 5.1s11 4.8 11 10.7-4.9 10.5-11 10.5zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.4-.3-.7-.4z"/></svg>
+  </a>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/devices.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
