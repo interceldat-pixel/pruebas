@@ -6,8 +6,8 @@
 
 const NEGOCIO = {
   nombre: "Intercel",
-  whatsapp: "5210000000000",          // 52 + 1 + lada + número, sin espacios
-  telefono: "(000) 000 0000",
+  whatsapp: "523931003000",           // 52 + número a 10 dígitos, sin espacios
+  telefono: "393 100 3000",
   correo: "ventas@intercel.mx",
   direccion: "Av. Principal 123, Col. Centro",
   ciudad: "Ciudad, Estado",
